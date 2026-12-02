@@ -67,7 +67,7 @@ export default function AuthScreen({ onAuthSuccess }) {
           <button className={`auth-button ${loading ? 'is-loading' : ''}`} type="submit" disabled={loading} aria-disabled={loading}>
             {loading ? <><LoaderCircle className="auth-spinner" size={16} aria-hidden="true" /><span>{isLogin ? 'Logging in...' : 'Creating vault...'}</span></> : <span>{isLogin ? 'Sign In' : 'Create Vault'}</span>}
           </button>
-          {loading && <p className="auth-loading-note" role="status">Connecting securely. This can take a moment on a sleeping server.</p>}
+          {loading && <p className="auth-loading-note" role="status">Connecting securely. A sleeping server can take up to a minute to wake.</p>}
         </form>
 
         <div className="auth-footer">
